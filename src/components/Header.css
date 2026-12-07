@@ -23,6 +23,7 @@
 .brand h1 {
   font-size: 22px;
   margin: 0;
+  color: #ffffff;
 }
 
 .brand p {
@@ -41,4 +42,31 @@
   background: #287b89;
   padding: 10px;
   border-radius: 50%;
+}
+
+/* Responsividade */
+
+@media (max-width: 700px) {
+
+.brand > div {
+  display: none;
+}
+
+.brand-logo {
+  width: 65px;
+  height: 65px;
+}
+
+.user-info {
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.user-avatar {
+  display: none;
+}
+
+.header {
+  padding: 10px 14px;
+}
 }
