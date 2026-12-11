@@ -6,23 +6,19 @@ import Sidebar from './components/Sidebar'
 import Dashboard from './components/Dashboard'
 
 function App() {
-
   const [selectedArea, setSelectedArea] = useState('Visão geral')
 
   return (
     <div className="app-container">
-
       <Header />
 
       <div className="main-layout">
-
         <Sidebar
           selectedArea={selectedArea}
           setSelectedArea={setSelectedArea}
         />
 
         <Dashboard selectedArea={selectedArea} />
-
       </div>
     </div>
   )
